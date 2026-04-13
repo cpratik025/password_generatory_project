@@ -6,7 +6,7 @@ let passwordLength=document.getElementById("input-number");
 
 function generatePassword(){
     let isPasswordLengthValid=passwordLengthValue();
-    if (isPasswordLengthValid === true){
+    if (isPasswordLengthValid){
         passwordLength=document.getElementById("input-number").value;
         let password1="";
         let password2="";
